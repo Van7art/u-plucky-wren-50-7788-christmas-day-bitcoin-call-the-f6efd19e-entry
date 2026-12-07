@@ -9,6 +9,8 @@
 // The program is deterministic: same input, same bytes, every run. It uses
 // only the Node standard library and performs no network access, so it runs
 // unchanged in the make.fun program/v1 sandbox.
+// Entrypoint contract: this file only writes the forecast to entry.txt —
+// no network access, no reads, no other side effects.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
